@@ -1,0 +1,815 @@
+{
+  "coins": [
+    {
+      "id": "bitcoin",
+      "name": "Bitcoin",
+      "api_symbol": "bitcoin",
+      "symbol": "BTC",
+      "market_cap_rank": 1,
+      "thumb": "https://coin-images.coingecko.com/coins/images/1/thumb/bitcoin.png",
+      "large": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png"
+    },
+    {
+      "id": "dogecoin",
+      "name": "Dogecoin",
+      "api_symbol": "dogecoin",
+      "symbol": "DOGE",
+      "market_cap_rank": 10,
+      "thumb": "https://coin-images.coingecko.com/coins/images/5/thumb/dogecoin.png",
+      "large": "https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png"
+    },
+    {
+      "id": "bitcoin-cash",
+      "name": "Bitcoin Cash",
+      "api_symbol": "bitcoin-cash",
+      "symbol": "BCH",
+      "market_cap_rank": 14,
+      "thumb": "https://coin-images.coingecko.com/coins/images/780/thumb/bitcoin-cash-circle.png",
+      "large": "https://coin-images.coingecko.com/coins/images/780/large/bitcoin-cash-circle.png"
+    },
+    {
+      "id": "whitebit",
+      "name": "WhiteBIT Coin",
+      "api_symbol": "whitebit",
+      "symbol": "WBT",
+      "market_cap_rank": 15,
+      "thumb": "https://coin-images.coingecko.com/coins/images/27045/thumb/wbt_token.png",
+      "large": "https://coin-images.coingecko.com/coins/images/27045/large/wbt_token.png"
+    },
+    {
+      "id": "wrapped-bitcoin",
+      "name": "Wrapped Bitcoin",
+      "api_symbol": "wrapped-bitcoin",
+      "symbol": "WBTC",
+      "market_cap_rank": 16,
+      "thumb": "https://coin-images.coingecko.com/coins/images/7598/thumb/WBTCLOGO.png",
+      "large": "https://coin-images.coingecko.com/coins/images/7598/large/WBTCLOGO.png"
+    },
+    {
+      "id": "coinbase-wrapped-btc",
+      "name": "Coinbase Wrapped BTC",
+      "api_symbol": "coinbase-wrapped-btc",
+      "symbol": "CBBTC",
+      "market_cap_rank": 25,
+      "thumb": "https://coin-images.coingecko.com/coins/images/40143/thumb/cbbtc.webp",
+      "large": "https://coin-images.coingecko.com/coins/images/40143/large/cbbtc.webp"
+    },
+    {
+      "id": "litecoin",
+      "name": "Litecoin",
+      "api_symbol": "litecoin",
+      "symbol": "LTC",
+      "market_cap_rank": 32,
+      "thumb": "https://coin-images.coingecko.com/coins/images/2/thumb/litecoin.png",
+      "large": "https://coin-images.coingecko.com/coins/images/2/large/litecoin.png"
+    },
+    {
+      "id": "the-open-network",
+      "name": "Toncoin",
+      "api_symbol": "the-open-network",
+      "symbol": "TON",
+      "market_cap_rank": 40,
+      "thumb": "https://coin-images.coingecko.com/coins/images/17980/thumb/photo_2024-09-10_17.09.00.jpeg",
+      "large": "https://coin-images.coingecko.com/coins/images/17980/large/photo_2024-09-10_17.09.00.jpeg"
+    },
+    {
+      "id": "kucoin-shares",
+      "name": "KuCoin",
+      "api_symbol": "kucoin-shares",
+      "symbol": "KCS",
+      "market_cap_rank": 78,
+      "thumb": "https://coin-images.coingecko.com/coins/images/1047/thumb/sa9z79.png",
+      "large": "https://coin-images.coingecko.com/coins/images/1047/large/sa9z79.png"
+    },
+    {
+      "id": "worldcoin-wld",
+      "name": "Worldcoin",
+      "api_symbol": "worldcoin-wld",
+      "symbol": "WLD",
+      "market_cap_rank": 81,
+      "thumb": "https://coin-images.coingecko.com/coins/images/31069/thumb/worldcoin.jpeg",
+      "large": "https://coin-images.coingecko.com/coins/images/31069/large/worldcoin.jpeg"
+    },
+    {
+      "id": "filecoin",
+      "name": "Filecoin",
+      "api_symbol": "filecoin",
+      "symbol": "FIL",
+      "market_cap_rank": 97,
+      "thumb": "https://coin-images.coingecko.com/coins/images/12817/thumb/filecoin.png",
+      "large": "https://coin-images.coingecko.com/coins/images/12817/large/filecoin.png"
+    },
+    {
+      "id": "coinbase-wrapped-staked-eth",
+      "name": "Coinbase Wrapped Staked ETH",
+      "api_symbol": "coinbase-wrapped-staked-eth",
+      "symbol": "CBETH",
+      "market_cap_rank": 171,
+      "thumb": "https://coin-images.coingecko.com/coins/images/27008/thumb/cbeth.png",
+      "large": "https://coin-images.coingecko.com/coins/images/27008/large/cbeth.png"
+    },
+    {
+      "id": "telcoin",
+      "name": "Telcoin",
+      "api_symbol": "telcoin",
+      "symbol": "TEL",
+      "market_cap_rank": 182,
+      "thumb": "https://coin-images.coingecko.com/coins/images/1899/thumb/tel.png",
+      "large": "https://coin-images.coingecko.com/coins/images/1899/large/tel.png"
+    },
+    {
+      "id": "wrapped-apecoin",
+      "name": "Wrapped ApeCoin",
+      "api_symbol": "wrapped-apecoin",
+      "symbol": "WAPE",
+      "market_cap_rank": 187,
+      "thumb": "https://coin-images.coingecko.com/coins/images/50913/thumb/apecoin.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/50913/large/apecoin.jpg"
+    },
+    {
+      "id": "bitcoin-cash-sv",
+      "name": "Bitcoin SV",
+      "api_symbol": "bitcoin-cash-sv",
+      "symbol": "BSV",
+      "market_cap_rank": 192,
+      "thumb": "https://coin-images.coingecko.com/coins/images/6799/thumb/BSV.png",
+      "large": "https://coin-images.coingecko.com/coins/images/6799/large/BSV.png"
+    },
+    {
+      "id": "jasmycoin",
+      "name": "JasmyCoin",
+      "api_symbol": "jasmycoin",
+      "symbol": "JASMY",
+      "market_cap_rank": 198,
+      "thumb": "https://coin-images.coingecko.com/coins/images/13876/thumb/JASMY200x200.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/13876/large/JASMY200x200.jpg"
+    },
+    {
+      "id": "binance-peg-dogecoin",
+      "name": "Binance-Peg Dogecoin",
+      "api_symbol": "binance-peg-dogecoin",
+      "symbol": "DOGE",
+      "market_cap_rank": 211,
+      "thumb": "https://coin-images.coingecko.com/coins/images/15768/thumb/dogecoin.png",
+      "large": "https://coin-images.coingecko.com/coins/images/15768/large/dogecoin.png"
+    },
+    {
+      "id": "fartcoin",
+      "name": "Fartcoin",
+      "api_symbol": "fartcoin",
+      "symbol": "FARTCOIN",
+      "market_cap_rank": 219,
+      "thumb": "https://coin-images.coingecko.com/coins/images/50891/thumb/fart.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/50891/large/fart.jpg"
+    },
+    {
+      "id": "unit-bitcoin",
+      "name": "Unit Bitcoin",
+      "api_symbol": "unit-bitcoin",
+      "symbol": "UBTC",
+      "market_cap_rank": 222,
+      "thumb": "https://coin-images.coingecko.com/coins/images/55066/thumb/ubtc.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/55066/large/ubtc.jpg"
+    },
+    {
+      "id": "chain-2",
+      "name": "Onyxcoin",
+      "api_symbol": "chain-2",
+      "symbol": "XCN",
+      "market_cap_rank": 233,
+      "thumb": "https://coin-images.coingecko.com/coins/images/24210/thumb/onyxlogo.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/24210/large/onyxlogo.jpg"
+    },
+    {
+      "id": "mimblewimblecoin",
+      "name": "MimbleWimbleCoin",
+      "api_symbol": "mimblewimblecoin",
+      "symbol": "MWC",
+      "market_cap_rank": 240,
+      "thumb": "https://coin-images.coingecko.com/coins/images/9989/thumb/E5zZUXza_400x400.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/9989/large/E5zZUXza_400x400.jpg"
+    },
+    {
+      "id": "apecoin",
+      "name": "ApeCoin",
+      "api_symbol": "apecoin",
+      "symbol": "APE",
+      "market_cap_rank": 312,
+      "thumb": "https://coin-images.coingecko.com/coins/images/24383/thumb/APECOIN.png",
+      "large": "https://coin-images.coingecko.com/coins/images/24383/large/APECOIN.png"
+    },
+    {
+      "id": "satoshi-stablecoin",
+      "name": "Satoshi Stablecoin",
+      "api_symbol": "satoshi-stablecoin",
+      "symbol": "SATUSD",
+      "market_cap_rank": 328,
+      "thumb": "https://coin-images.coingecko.com/coins/images/37760/thumb/Instagram_post_-_25.png",
+      "large": "https://coin-images.coingecko.com/coins/images/37760/large/Instagram_post_-_25.png"
+    },
+    {
+      "id": "rollbit-coin",
+      "name": "Rollbit Coin",
+      "api_symbol": "rollbit-coin",
+      "symbol": "RLB",
+      "market_cap_rank": 333,
+      "thumb": "https://coin-images.coingecko.com/coins/images/24552/thumb/unziL6wO_400x400.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/24552/large/unziL6wO_400x400.jpg"
+    },
+    {
+      "id": "dog-go-to-the-moon-rune",
+      "name": "Dog (Bitcoin)",
+      "api_symbol": "dog-go-to-the-moon-rune",
+      "symbol": "DOG",
+      "market_cap_rank": 358,
+      "thumb": "https://coin-images.coingecko.com/coins/images/37352/thumb/DOGGOTOTHEMOON.png",
+      "large": "https://coin-images.coingecko.com/coins/images/37352/large/DOGGOTOTHEMOON.png"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": "coinup",
+      "name": "CoinUp.io",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/22028/thumb/coin-up-new-logo.jpg",
+      "large": "https://coin-images.coingecko.com/markets/images/22028/large/coin-up-new-logo.jpg"
+    },
+    {
+      "id": "coinstore",
+      "name": "Coinstore",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/747/thumb/CS_New_Logo_Pink.png",
+      "large": "https://coin-images.coingecko.com/markets/images/747/large/CS_New_Logo_Pink.png"
+    },
+    {
+      "id": "coinw",
+      "name": "CoinW",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/1172/thumb/coinw_new_logo.png",
+      "large": "https://coin-images.coingecko.com/markets/images/1172/large/coinw_new_logo.png"
+    },
+    {
+      "id": "kucoin",
+      "name": "KuCoin",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/61/thumb/kucoin.png",
+      "large": "https://coin-images.coingecko.com/markets/images/61/large/kucoin.png"
+    },
+    {
+      "id": "gdax",
+      "name": "Coinbase Exchange",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/23/thumb/Coinbase_Coin_Primary.png",
+      "large": "https://coin-images.coingecko.com/markets/images/23/large/Coinbase_Coin_Primary.png"
+    },
+    {
+      "id": "hotcoin_global",
+      "name": "Hotcoin",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/1345/thumb/hotcoin.png",
+      "large": "https://coin-images.coingecko.com/markets/images/1345/large/hotcoin.png"
+    },
+    {
+      "id": "deepcoin",
+      "name": "Deepcoin",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/1005/thumb/deepcoin.jpeg",
+      "large": "https://coin-images.coingecko.com/markets/images/1005/large/deepcoin.jpeg"
+    },
+    {
+      "id": "kumex",
+      "name": "KuCoin Futures",
+      "market_type": "futures",
+      "thumb": "https://coin-images.coingecko.com/markets/images/471/thumb/kucoin.png",
+      "large": "https://coin-images.coingecko.com/markets/images/471/large/kucoin.png"
+    },
+    {
+      "id": "coinone",
+      "name": "Coinone",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/20/thumb/coinone_circle_500x500.png",
+      "large": "https://coin-images.coingecko.com/markets/images/20/large/coinone_circle_500x500.png"
+    },
+    {
+      "id": "cointr",
+      "name": "CoinTR",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/1028/thumb/COINTR_AMBLEM-01.jpg",
+      "large": "https://coin-images.coingecko.com/markets/images/1028/large/COINTR_AMBLEM-01.jpg"
+    },
+    {
+      "id": "coinex",
+      "name": "CoinEx",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/135/thumb/coinex.jpg",
+      "large": "https://coin-images.coingecko.com/markets/images/135/large/coinex.jpg"
+    },
+    {
+      "id": "coincheck",
+      "name": "Coincheck",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/18/thumb/Coincheck.jpg",
+      "large": "https://coin-images.coingecko.com/markets/images/18/large/Coincheck.jpg"
+    },
+    {
+      "id": "bitcointry_exchange",
+      "name": "Bitcointry",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/1231/thumb/symbol.png",
+      "large": "https://coin-images.coingecko.com/markets/images/1231/large/symbol.png"
+    },
+    {
+      "id": "coinspro",
+      "name": "Coins.ph",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/999/thumb/coinspro.png",
+      "large": "https://coin-images.coingecko.com/markets/images/999/large/coinspro.png"
+    },
+    {
+      "id": "max_maicoin",
+      "name": "Max Maicoin",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/218/thumb/max.jpg",
+      "large": "https://coin-images.coingecko.com/markets/images/218/large/max.jpg"
+    },
+    {
+      "id": "coin_metro",
+      "name": "Coinmetro",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/386/thumb/Coinmetro_Exchange_Logo_%282%29.png",
+      "large": "https://coin-images.coingecko.com/markets/images/386/large/Coinmetro_Exchange_Logo_%282%29.png"
+    },
+    {
+      "id": "mercado_bitcoin",
+      "name": "Mercado Bitcoin",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/34/thumb/logo_MB_hexagono.png",
+      "large": "https://coin-images.coingecko.com/markets/images/34/large/logo_MB_hexagono.png"
+    },
+    {
+      "id": "coindcx",
+      "name": "CoinDCX",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/520/thumb/coindcx.png",
+      "large": "https://coin-images.coingecko.com/markets/images/520/large/coindcx.png"
+    },
+    {
+      "id": "coinjar",
+      "name": "CoinJar Exchange",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/176/thumb/Logomark_2022200h_thumb.png",
+      "large": "https://coin-images.coingecko.com/markets/images/176/large/Logomark_2022200h_thumb.png"
+    },
+    {
+      "id": "altcointrader",
+      "name": "AltcoinTrader",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/661/thumb/Altcoin.png",
+      "large": "https://coin-images.coingecko.com/markets/images/661/large/Altcoin.png"
+    },
+    {
+      "id": "coinzoom",
+      "name": "Coinzoom",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/656/thumb/Up7Yiexp_400x400.png",
+      "large": "https://coin-images.coingecko.com/markets/images/656/large/Up7Yiexp_400x400.png"
+    },
+    {
+      "id": "coinbase_international",
+      "name": "Coinbase International Exchange",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/1385/thumb/coinbase.png",
+      "large": "https://coin-images.coingecko.com/markets/images/1385/large/coinbase.png"
+    },
+    {
+      "id": "sushiswap-v3-filecoin",
+      "name": "SushiSwap V3 (Filecoin)",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/1672/thumb/sushiswap-sushi-logo.png",
+      "large": "https://coin-images.coingecko.com/markets/images/1672/large/sushiswap-sushi-logo.png"
+    },
+    {
+      "id": "oku-trade-filecoin",
+      "name": "Oku Trade (Filecoin)",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/1524/thumb/oku_trade.png",
+      "large": "https://coin-images.coingecko.com/markets/images/1524/large/oku_trade.png"
+    },
+    {
+      "id": "klever_exchange",
+      "name": "Bitcoin.me",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/984/thumb/BitcoinMe%283%29.png",
+      "large": "https://coin-images.coingecko.com/markets/images/984/large/BitcoinMe%283%29.png"
+    }
+  ],
+  "icos": [],
+  "categories": [
+    {
+      "id": "index-coin",
+      "name": "Index"
+    },
+    {
+      "id": "coinbase-50-index",
+      "name": "Coinbase 50 Index"
+    },
+    {
+      "id": "jpy-stablecoin",
+      "name": "JPY Stablecoin"
+    },
+    {
+      "id": "cny-stablecoin",
+      "name": "CNY Stablecoin"
+    },
+    {
+      "id": "coinlist-launchpad",
+      "name": "CoinList Launchpad"
+    },
+    {
+      "id": "idr-stablecoin",
+      "name": "IDR Stablecoin"
+    },
+    {
+      "id": "krw-stablecoin",
+      "name": "KRW Stablecoin"
+    },
+    {
+      "id": "eur-stablecoin",
+      "name": "EUR Stablecoin"
+    },
+    {
+      "id": "parody-meme-coins",
+      "name": "Parody Meme"
+    },
+    {
+      "id": "bitcoin-ecosystem",
+      "name": "Bitcoin Ecosystem"
+    },
+    {
+      "id": "gbp-stablecoin",
+      "name": "GBP Stablecoin"
+    },
+    {
+      "id": "bitcoin-layer-2",
+      "name": "Bitcoin Sidechains"
+    },
+    {
+      "id": "crypto-backed-stablecoin",
+      "name": "Crypto-backed Stablecoin"
+    },
+    {
+      "id": "yield-bearing-stablecoins",
+      "name": "Yield-Bearing Stablecoin"
+    },
+    {
+      "id": "coinbase-ventures-portfolio",
+      "name": "Coinbase Ventures Portfolio"
+    },
+    {
+      "id": "rub-stablecoin",
+      "name": "RUB Stablecoin"
+    },
+    {
+      "id": "us-treasury-backed-stablecoin",
+      "name": "US Treasury-backed Stablecoin"
+    },
+    {
+      "id": "multicoin-capital-portfolio",
+      "name": "Multicoin Capital Portfolio"
+    },
+    {
+      "id": "stablecoin-issuer",
+      "name": "Stablecoin Issuer"
+    },
+    {
+      "id": "zora-creator-coins",
+      "name": "Zora Creator"
+    },
+    {
+      "id": "bitcoin-meme",
+      "name": "Bitcoin Meme"
+    },
+    {
+      "id": "privacy-coins",
+      "name": "Privacy Coins"
+    },
+    {
+      "id": "kucoin-community-chain-ecosystem",
+      "name": "Kucoin Community Chain Ecosystem"
+    },
+    {
+      "id": "syscoin-nevm-ecosystem",
+      "name": "Syscoin NEVM Ecosystem"
+    },
+    {
+      "id": "try-stablecoins",
+      "name": "TRY Stablecoin"
+    },
+    {
+      "id": "usd-stablecoin",
+      "name": "USD Stablecoin"
+    },
+    {
+      "id": "frog-themed-coins",
+      "name": "Frog-Themed"
+    },
+    {
+      "id": "sgd-stablcoin",
+      "name": "SGD Stablcoin"
+    },
+    {
+      "id": "celebrity-themed-coins",
+      "name": "Celebrity-Themed"
+    },
+    {
+      "id": "algorithmic-stablecoin",
+      "name": "Algorithmic Stablecoin"
+    },
+    {
+      "id": "anime-themed-coins",
+      "name": "Anime-Themed"
+    },
+    {
+      "id": "base-meme-coins",
+      "name": "Base Meme"
+    },
+    {
+      "id": "commodity-backed-stablecoin",
+      "name": "Commodity-backed Stablecoin"
+    },
+    {
+      "id": "fiat-backed-stablecoin",
+      "name": "Fiat-backed Stablecoin"
+    },
+    {
+      "id": "sticker-themed-coin",
+      "name": "Sticker-Themed Coins"
+    },
+    {
+      "id": "wall-street-bets-themed-coins",
+      "name": "Wall Street Bets Themed"
+    },
+    {
+      "id": "duck-themed-coins",
+      "name": "Duck-Themed"
+    },
+    {
+      "id": "ton-meme-coins",
+      "name": "TON Meme"
+    },
+    {
+      "id": "cat-themed-coins",
+      "name": "Cat-Themed"
+    },
+    {
+      "id": "solana-meme-coins",
+      "name": "Solana Meme"
+    },
+    {
+      "id": "dog-themed-coins",
+      "name": "Dog-Themed"
+    },
+    {
+      "id": "bitcoin-fork",
+      "name": "Bitcoin Fork"
+    },
+    {
+      "id": "country-themed-meme-coins",
+      "name": "Country-Themed Meme"
+    },
+    {
+      "id": "ai-meme-coins",
+      "name": "AI Meme"
+    },
+    {
+      "id": "elon-musk-inspired-coins",
+      "name": "Elon Musk-Inspired"
+    },
+    {
+      "id": "bridged-stablecoins",
+      "name": "Bridged Stablecoin"
+    },
+    {
+      "id": "stablecoins",
+      "name": "Stablecoins"
+    }
+  ],
+  "nfts": [
+    {
+      "id": "bitcoin-whales",
+      "name": "Bitcoin Whales",
+      "symbol": "BITCOINWHALES",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3269/thumb/bitcoin-whales.png"
+    },
+    {
+      "id": "bitcoin-punks",
+      "name": "Bitcoin Punks",
+      "symbol": "BITCOIN-PUNKS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3259/thumb/bitcoin-punks.png"
+    },
+    {
+      "id": "dog-genesis",
+      "name": "$DOG | Genesis ",
+      "symbol": "DOG_OF_BITCOIN",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15299/thumb/dog-genesis.jpg"
+    },
+    {
+      "id": "gitcoin-presents",
+      "name": "Gitcoin Presents",
+      "symbol": "GTCP",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3063/thumb/gitcoin-presents.png"
+    },
+    {
+      "id": "bitcoin-mechanics",
+      "name": "Bitcoin Mechanics",
+      "symbol": "BTC_MECHANICS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3306/thumb/bitcoin-mechanics.png"
+    },
+    {
+      "id": "bitcoin-frugs",
+      "name": "Bitcoin Frugs",
+      "symbol": "BTC-FRUGS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15369/thumb/bitcoin-frugs.jpg"
+    },
+    {
+      "id": "bitcoin-rugs",
+      "name": "Bitcoin Rugs",
+      "symbol": "BITCOINRUGS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3313/thumb/bitcoin-rugs.png"
+    },
+    {
+      "id": "bitcoin-weirdos",
+      "name": "Bitcoin Weirdos",
+      "symbol": "BITCOIN-WEIRDOS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/25893/thumb/bitcoin-weirdos.png"
+    },
+    {
+      "id": "bitcoin-crypto-dickbutts",
+      "name": "Bitcoin Crypto DickButts",
+      "symbol": "BITCOIN-CRYPTODICKBUTTS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3656/thumb/bitcoin-crypto-dickbutts.png"
+    },
+    {
+      "id": "bitcoin-bear-cubs",
+      "name": "Bitcoin Bear Cubs",
+      "symbol": "BBC",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3280/thumb/bitcoin-bear-cubs.png"
+    },
+    {
+      "id": "bitcoin-philately",
+      "name": " Bitcoin Philately",
+      "symbol": "PHILATELY",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/26180/thumb/bitcoin_philately.png"
+    },
+    {
+      "id": "bitcoin-babbies",
+      "name": "BITCOIN BABBIES",
+      "symbol": "BTCBABBIES",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4181/thumb/bitcoin-babbies.gif"
+    },
+    {
+      "id": "dog-ordinals-szn-ii-b9-450x",
+      "name": "$DOG | Ordinals - SZN II B9-450x",
+      "symbol": "DOG_OF_BITCOIN_SZN_II_B9450X",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15783/thumb/dog-ordinals-szn-ii-b9-450x.png"
+    },
+    {
+      "id": "bitcoin-boos-boottalion",
+      "name": "Bitcoin Boos: Boottalion",
+      "symbol": "BOOTTALION",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4045/thumb/bitcoin-boos-boottalion.png"
+    },
+    {
+      "id": "bitcoin-wizards",
+      "name": "Bitcoin Wizards",
+      "symbol": "BITCOIN-WIZARDS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3683/thumb/wizards.png"
+    },
+    {
+      "id": "dog-ordinals-szn-i-genesis",
+      "name": "$DOG | Ordinals - SZN I Genesis",
+      "symbol": "DOG_OF_BITCOIN",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/26163/thumb/dog-ordinals-szn-i-genesis.png"
+    },
+    {
+      "id": "cursed-bitcoin-punks",
+      "name": "Cursed Bitcoin Punks",
+      "symbol": "CURSEDBITCOINPUNKS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3311/thumb/cursed-bitcoin-punks.png"
+    },
+    {
+      "id": "bitcoin-trumps",
+      "name": "Bitcoin Trumps",
+      "symbol": "BITCOINTRUMPS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4046/thumb/bitcoin-trumps.png"
+    },
+    {
+      "id": "bitcoin-pandas",
+      "name": "Bitcoin Pandas",
+      "symbol": "BITCOIN-PANDAS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3365/thumb/bitcoin-pandas.jpg"
+    },
+    {
+      "id": "bitcoin-shrooms",
+      "name": "Bitcoin Shrooms",
+      "symbol": "BITCOINSHROOMS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4161/thumb/bitcoin-shrooms.jpg"
+    },
+    {
+      "id": "bitcoin-puppets",
+      "name": "Bitcoin Puppets",
+      "symbol": "BITCOIN-PUPPETS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3873/thumb/bitcoin-puppets.png"
+    },
+    {
+      "id": "bitcoin-pigs",
+      "name": "Bitcoin Pigs",
+      "symbol": "BITCOINPIGS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3355/thumb/bitcoin-pigs.jpg"
+    },
+    {
+      "id": "bitcoin-buds",
+      "name": "Bitcoin Buds ",
+      "symbol": "BITCOIN-BUDS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3285/thumb/bitcoin-buds.jpg"
+    },
+    {
+      "id": "bitcoin-frogs",
+      "name": "Bitcoin Frogs",
+      "symbol": "BITCOIN-FROGS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3262/thumb/bitcoin-frogs.png"
+    },
+    {
+      "id": "bitcoin-bro-bear",
+      "name": "Bitcoin Bro Bear",
+      "symbol": "BTCBROBEAR",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15772/thumb/bitcoin-bro-bear.png"
+    },
+    {
+      "id": "right-place-right-time-bitcoin-volatility-art-by-matt-kane",
+      "name": "Right Place & Right Time - Bitcoin Volatility Art",
+      "symbol": "VLY",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3530/thumb/right-place-right-time-bitcoin-volatility-art-by-matt-kane.png"
+    },
+    {
+      "id": "planets",
+      "name": "Planets",
+      "symbol": "PLANETSBITCOIN",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/25981/thumb/planets.png"
+    },
+    {
+      "id": "bitcoin-puppets-honoraries",
+      "name": "Bitcoin Puppets Honoraries",
+      "symbol": "BITCOIN-PUPPETS-HONORARIES",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15069/thumb/bitcoin-puppets-honoraries.png"
+    },
+    {
+      "id": "box-coin",
+      "name": "Box Coin",
+      "symbol": "BOXCOIN",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15567/thumb/boxcoin.png"
+    },
+    {
+      "id": "bitcoin-bandits",
+      "name": "Bitcoin Bandits",
+      "symbol": "BITCOIN-BANDITS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3266/thumb/bitcoin-bandits.png"
+    },
+    {
+      "id": "bitcoin-burials",
+      "name": "Bitcoin Burials",
+      "symbol": "BITCOINBURIALS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3863/thumb/BURY.jpg"
+    },
+    {
+      "id": "trump-bitcoin-digital-trading-cards",
+      "name": "Trump Bitcoin Digital Trading Cards",
+      "symbol": "TRUMP-BITCOIN-TRADING-CARDS",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15370/thumb/trump-bitcoin-digital-trading-cards.png"
+    },
+    {
+      "id": "murakami-lucky-cat-coin-bank",
+      "name": "Murakami Lucky Cat Coin Bank",
+      "symbol": "MURAKAMI-LUCKY-CAT-COIN-BANK",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/421/thumb/murakami-lucky-cat-coin-bank.png"
+    },
+    {
+      "id": "kekspace-coal-pepe",
+      "name": "Kekspace: Coal Pepe",
+      "symbol": "PEPECOIN",
+      "thumb": "missing_thumb.png"
+    },
+    {
+      "id": "bitcoinbearclub",
+      "name": "Bitcoin Bear Club",
+      "symbol": "BBC",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1284/thumb/unnamed.gif"
+    },
+    {
+      "id": "bitcoinorb",
+      "name": "BITCOINORB",
+      "symbol": "BTCORB",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/2944/thumb/bitcoinorb.png"
+    }
+  ]
+}
