@@ -46,7 +46,7 @@ export default function Trending() {
           className='flex flex-col items-center justify-center gap-y-6'
         >
           <h1
-            className='font-semibold text-4xl lg:text-6xl bg-linear-to-r text-left from-orange-300 via-amber-300 to-amber-50 bg-clip-text text-transparent p-2'
+            className='font-semibold text-3xl lg:text-5xl bg-linear-to-r text-left from-orange-300 via-amber-300 to-amber-50 bg-clip-text text-transparent p-2'
           >Your favorite crypto site just got better!</h1>
           
 

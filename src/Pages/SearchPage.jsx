@@ -55,7 +55,7 @@ export default function SearchPage() {
 
   const renderSearches = currentItems.map((item) => (
     <div key={item.id}
-      className='text-white bg-[#131619] flex flex-col max-w-45  gap-y-5 justify-evenly p-2 rounded-xl
+      className='text-white bg-[#131619] flex flex-col max-w-50 min-w-[300px]  gap-y-5 justify-evenly p-2 rounded-xl
         transition-transform duration-300 hover:scale-105  items-center '
 
     >
@@ -153,7 +153,7 @@ export default function SearchPage() {
         {`Showing results for ${params.query}`}
       </h1>
       <div
-        className='grid grid-cols-2   md:grid-cols-3 lg:grid-cols-4 p-2 gap-y-7 gap-x-10'
+        className='grid grid-cols-1 sm:grid-cols-2  md:grid-cols-3 lg:grid-cols-4 p-2 gap-y-7 gap-x-10 min-w-[300px]'
       >
 
         <FinalList isLoading={isLoading} queryData={queryData} renderSearches={renderSearches} />

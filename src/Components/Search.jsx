@@ -14,10 +14,10 @@ export default function Search() {
   //console.log(userInput)
   return (
     <div
-      className='flex flex-col gap-x-5 gap-y-4 w-full justify-center items-center'
+      className='flex flex-col gap-x-5 gap-y-4 max-w-110 lg:max-w-full justify-center items-center'
     >
       <p
-                className='text-3xl font-medium text-left
+                className='text-2xl lg:text-3xl font-medium text-left
                 bg-linear-to-r from-orange-200  to-amber-50 bg-clip-text text-transparent'
                 >Search for coins</p>
       <div
